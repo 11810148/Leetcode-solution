@@ -1,11 +1,14 @@
 class Solution {
     public boolean isPowerOfTwo(int n) {
-      if(n<=0) return false;
-     
-       n= n & (n-1);
-        if(n==0)return true;
+      if(n<=0){
+        return false;
+      }
+      else if((n & (n-1))==0){
+         return true;
+      }
 
         return false;
-        
+       
+
     }
 }
