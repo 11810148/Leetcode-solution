@@ -1,17 +1,18 @@
 class Solution {
     public boolean isPalindrome(int x) {
         if(x<0)return false;
-       String str=Integer.toString(x);
-      for(int i=0,j=str.length()-1;i<j;i++,j--){
-          if(str.charAt(i)!=str.charAt(j)){
-            return false;
-          }
-          else{
-            continue;
-          }
+        int y=x;
+      int ans=0;
+      while(y!=0){
+        ans=ans*10+(y%10);
+        y=y/10;
 
       }
-      return true;
+     if(ans==x)return true;
 
+        else{
+ return false;
+        }
+      
     }
 }
