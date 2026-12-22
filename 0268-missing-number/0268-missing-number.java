@@ -1,10 +1,11 @@
 class Solution {
     public int missingNumber(int[] nums) {
-        int res=0;
+        int sum=0;
         for(int i=0;i<nums.length;i++){
-          res=res^((i+1)^nums[i]);
+         sum+=nums[i];
         }
+       int tmpSum=((1+nums.length)*(nums.length))/2;
 
-return res;
+       return tmpSum-sum;
     }
 }
