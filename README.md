@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/11810148/Leetcode-solution/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/11810148/Leetcode-solution/tree/master/0344-reverse-string) |
 | [0451-sort-characters-by-frequency](https://github.com/11810148/Leetcode-solution/tree/master/0451-sort-characters-by-frequency) |
+| [0796-rotate-string](https://github.com/11810148/Leetcode-solution/tree/master/0796-rotate-string) |
 ## Stack
 |  |
 | ------- |
@@ -109,4 +110,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/11810148/Leetcode-solution/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/11810148/Leetcode-solution/tree/master/0232-implement-queue-using-stacks) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/11810148/Leetcode-solution/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
