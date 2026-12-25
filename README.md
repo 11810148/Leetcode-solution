@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/11810148/Leetcode-solution/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/11810148/Leetcode-solution/tree/master/0014-longest-common-prefix) |
 | [0268-missing-number](https://github.com/11810148/Leetcode-solution/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/11810148/Leetcode-solution/tree/master/0347-top-k-frequent-elements) |
 | [0506-relative-ranks](https://github.com/11810148/Leetcode-solution/tree/master/0506-relative-ranks) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/11810148/Leetcode-solution/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/11810148/Leetcode-solution/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/11810148/Leetcode-solution/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/11810148/Leetcode-solution/tree/master/0344-reverse-string) |
@@ -114,4 +116,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/11810148/Leetcode-solution/tree/master/0796-rotate-string) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/11810148/Leetcode-solution/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
