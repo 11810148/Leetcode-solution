@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/11810148/Leetcode-solution/tree/master/0347-top-k-frequent-elements) |
 | [0506-relative-ranks](https://github.com/11810148/Leetcode-solution/tree/master/0506-relative-ranks) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/11810148/Leetcode-solution/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1816-truncate-sentence](https://github.com/11810148/Leetcode-solution/tree/master/1816-truncate-sentence) |
 ## Hash Table
 |  |
 | ------- |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0557-reverse-words-in-a-string-iii](https://github.com/11810148/Leetcode-solution/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0796-rotate-string](https://github.com/11810148/Leetcode-solution/tree/master/0796-rotate-string) |
 | [1451-rearrange-words-in-a-sentence](https://github.com/11810148/Leetcode-solution/tree/master/1451-rearrange-words-in-a-sentence) |
+| [1816-truncate-sentence](https://github.com/11810148/Leetcode-solution/tree/master/1816-truncate-sentence) |
 ## Stack
 |  |
 | ------- |
