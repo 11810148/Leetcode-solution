@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/11810148/Leetcode-solution/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/11810148/Leetcode-solution/tree/master/0014-longest-common-prefix) |
+| [0128-longest-consecutive-sequence](https://github.com/11810148/Leetcode-solution/tree/master/0128-longest-consecutive-sequence) |
 | [0268-missing-number](https://github.com/11810148/Leetcode-solution/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/11810148/Leetcode-solution/tree/master/0347-top-k-frequent-elements) |
 | [0506-relative-ranks](https://github.com/11810148/Leetcode-solution/tree/master/0506-relative-ranks) |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/11810148/Leetcode-solution/tree/master/0001-two-sum) |
+| [0128-longest-consecutive-sequence](https://github.com/11810148/Leetcode-solution/tree/master/0128-longest-consecutive-sequence) |
 | [0268-missing-number](https://github.com/11810148/Leetcode-solution/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/11810148/Leetcode-solution/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/11810148/Leetcode-solution/tree/master/0451-sort-characters-by-frequency) |
@@ -128,4 +130,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/11810148/Leetcode-solution/tree/master/0014-longest-common-prefix) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/11810148/Leetcode-solution/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
